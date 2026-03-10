@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green IT – Quiz</title>
+</head>
+<body>
+    <header>
+    <a href="https://www.greenit.fr/">
+        <img src="../img/GreenIT.jpg" alt="GreenIT Logo" width="1200" height="400">
+    </a>
+    <nav>
+        <a href="./acceuil.html">Acceuil</a>
+        <a href="./GreenITSiteWeb.html">Green IT & Sites web</a>
+        <a href="./QuizGreenIT.html">Quiz Green IT</a>
+        <a href="./apropos.html">À propos</a>
+    </nav>
+    </header>
+    <form>
+        <fieldset>
+        <legend>Vos informations</legend>
+        <ol style="list-style-type: none;">
+        <li><label for="nom">nom</label>
+        <input type="text" id="nom" name="nom"><br></li>
+        <li><label for="prenom">prénom</label>
+        <input type="text" id="prenom" name="prenom"><br></li>
+        <li><label for="date">date de naissance</label>
+        <input type="date" id="date" name="date"><br></li>
+        <li><label for="adresse_mail">addresse mail</label>
+        <input type="text" id="adresse_mail" name="adresse_mail"><br></li>
+        <li><label for="statut">statut</label>
+        <select name="statut" id="statut">
+            <option value="etudiant">étudiant</option>
+            <option value="enseignant">enseignant</option>
+            <option value="autre">autre</option>
+        </select></li>
+        </ol>
+        </fieldset>
+    
+        <fieldset>
+        <legend>Quiz sur la Green IT</legend>
+        <ol style="list-style-type: decimal;">
+            <li><label>Qu'est-ce que la Green IT ?</label><br>
+                <input type="radio" id="option1" name="question1" value="option1">
+                <label for="option1">a) Une pratique visant à reduire l'impact environemental des technologies de l'information</label><br>
+                <input type="radio" id="option2" name="question1" value="option2">
+                <label for="option2">b) Un système de recyclage des anciens ordinateurs</label><br>
+                <input type="radio" id="option3" name="question1" value="option3">
+                <label for="option3">c) une methode pour augmenter la consomations énétique des serveurs</label><br>
+            </li>
+            <li><label>2) quel est l'objectif principal de la Green IT ?</label><br>
+                <input type="checkbox" id="option4" name="question2" value="option4">
+                <label for="option4">a) Reduire la consommations d'énergie</label><br>
+                <input type="checkbox" id="option5" name="question2" value="option5">
+                <label for="option5">b) Minimiser les déchets électronique</label><br>
+                <input type="checkbox" id="option6" name="question2" value="option6">
+                <label for="option6">c) Optimiser les performances des appareils électroniques</label><br>
+            </li>
+            <li>
+                <label for="avis">Donnez un avis sur la Green IT :</label><br>
+                <input type="text" id="avis" name="avis"><br>
+            </li>
+
+        </ol>
+        </fieldset>
+        <button type="submit">envoyer</button>
+    </form>
+
+
+    <footer>
+    <p>©️2026 Mohamed HAMIDI.</p>
+    <p>Tous droits réservés.</p>
+    <a href="https://www.greenit.fr/">En savoir plus</a>
+    </footer>
+</body>
+</html>
